@@ -5,6 +5,7 @@
         <title>Propaganda del odio</title>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="referrer" content="no-referrer">
 
         <!--bootstrap-->
         <link rel="stylesheet" href="https://unpkg.com/bootstrap@4.6.2/dist/css/bootstrap.min.css">
@@ -37,8 +38,8 @@
                         <div class='col-lg-6' v-for="(item, itemIndex) in side">
 
                             <div class="info">
-                                <div class='title' data-toggle="collapse" v-bind:data-target="'#' + date + '_' + sideKey + '_' + itemIndex">{{item.title}}</div>
-                                <div v-bind:id="date + '_' + sideKey + '_' + itemIndex" class="desc collapse">
+                                <div class='title' data-toggle="collapse" v-bind:data-target="'#news_' + date + '_' + sideKey + '_' + itemIndex">{{item.title}}</div>
+                                <div v-bind:id="'news_' + date + '_' + sideKey + '_' + itemIndex" class="desc collapse">
                                     <div>
                                         {{item.title}}
                                         <small v-show="item.desc">{{item.desc}}</small>
