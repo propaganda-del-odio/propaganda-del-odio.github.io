@@ -12,7 +12,7 @@ define(function () {
         //1-oct
         {
             title: "Tumban a un policía con una silla cuando accedía a un colegio del referéndum",
-            img: "http://static1.laverdad.es/www/multimedia/201710/01/media/cortadas/silla-kIiD-U40922716463TtG-624x385@La%20Verdad.jpg",
+            img: "https://static1.laverdad.es/www/multimedia/201710/01/media/cortadas/silla-kIiD-U40922716463TtG-624x385@La%20Verdad.jpg",
             url: "http://www.laverdad.es/nacional/tumban-policia-silla-20171001185133-nt.html",
             date: "2017-10-01"
         },
@@ -49,7 +49,7 @@ define(function () {
         },
         {
             title: "Lo nunca visto: gitanos defienden a la Guardia Civil tras romper urnas en Gerona",
-            img: "https://widget.adprotv.com/pictures/5969/2455969/on12za9ad4s_crop2sub1.jpg",
+            img: "https://s2.elespanol.com/2017/10/02/reportajes/1-o-_referendum_1_de_octubre-gerona_-ciudad-reportajes_251235052_48950724_1706x960.jpg",
             url: "https://www.elespanol.com/reportajes/20171002/251224880_0.html",
             date: "2017-10-02"
         },
