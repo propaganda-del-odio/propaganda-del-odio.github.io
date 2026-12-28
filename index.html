@@ -9,7 +9,7 @@
 
         <!--bootstrap-->
         <link rel="stylesheet" href="https://unpkg.com/bootstrap@4.6.2/dist/css/bootstrap.min.css">
-        <link rel="stylesheet" href="styles.css">
+        <link rel="stylesheet" href="styles.css?v=2">
 
         <script src="https://code.jquery.com/jquery-3.2.1.min.js"></script>        
         <script src="https://unpkg.com/popper.js@1.16.1/dist/umd/popper.min.js"></script>
@@ -51,7 +51,7 @@
                             <!--IMG-->
                             <a v-bind:href='item.url' target="_blank">
                                 <div class='col-sm-12 col-md-9 col-lg-12' style="margin:auto">
-                                    <div class='img'><img v-bind:src='item.img' v-bind:alt='item.title' referrerpolicy='no-referrer'></div>
+                                    <div class='img'><img v-bind:src='item.img' alt='' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
                                 </div>  
                             </a>
 
