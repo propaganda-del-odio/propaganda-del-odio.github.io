@@ -51,7 +51,7 @@
                             <!--IMG-->
                             <a v-bind:href='item.url' target="_blank">
                                 <div class='col-sm-12 col-md-9 col-lg-12' style="margin:auto">
-                                    <div class='img' v-bind:style="'background-image:url(' + item.img + ')'"></div>
+                                    <div class='img'><img v-bind:src='item.img' v-bind:alt='item.title' referrerpolicy='no-referrer'></div>
                                 </div>  
                             </a>
 
@@ -86,11 +86,11 @@ var app = new Vue({
     mounted: function () {
         var self = this;
 
-        require(["data/Esp.js"], function (Esp) {
+        require(["data/Esp.js?v=2"], function (Esp) {
             var data = self.dataLoad(Esp, "esp");
             self.news = Object.assign({}, self.news, data);
         });
-        require(["data/Cat.js"], function (Cat) {
+        require(["data/Cat.js?v=2"], function (Cat) {
             var data = self.dataLoad(Cat, "cat");
             self.news = Object.assign({}, self.news, data);
         });
