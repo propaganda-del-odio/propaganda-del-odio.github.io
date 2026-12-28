@@ -5,7 +5,7 @@ define(function () {
         //15-sep
         {
             title: "Juncker asegura que la UE respetará el resultado del referéndum",
-            img: "http://www.elnacional.cat/uploads/s1/11/35/23/1/636239879960429985_2_302x302.jpg",
+            img: "https://www.elnacional.cat/uploads/s1/11/35/23/1/636239879960429985_2_302x302.jpg",
             url: "http://www.elnacional.cat/ca/politica/juncker-europa-suport-referendum_191460_102.html",
             date: "2017-09-15"
         },
@@ -49,13 +49,13 @@ define(function () {
         },
         {
             title: "UGT y CCOO de Catalunya convocan huelga a pesar del rechazo de sus cúpulas estatales",
-            img: "http://www.elnacional.cat/uploads/s1/27/13/13/7/imatges_fotogaleria_referendum_1octubre09_2_302x302.jpg",
+            img: "https://www.elnacional.cat/uploads/s1/27/13/13/7/imatges_fotogaleria_referendum_1octubre09_2_302x302.jpg",
             url: "http://www.elnacional.cat/es/politica/ugt-ccoo-huelga-general-referendum_197877_102.html",
             date: "2017-10-02"
         },
         {
             title: "El alto comisionado de la ONU pide una investigación de la violencia en Cataluña",
-            img: "http://www.ohchr.org/_layouts/15/OHCHR/OHCHR_images/logo_print.jpg",
+            img: "https://images.ecestaticos.com/aaGSpvWh3ehDGWLZFIltARZ6RGE=/0x156:2264x1345/600x315/filters:fill(white):format(jpg):quality(99):watermark(f.elconfidencial.com/file/65c/43d/0ca/65c43d0ca5dbd5ff8f19b44167343db9.png,0,275,1)/f.elconfidencial.com/original/a8b/9d4/09b/a8b9d409b5cf6f1b0eae5c7711e40339.jpg",
             url: "https://www.elconfidencial.com/mundo/2017-10-02/ato-comisionado-onu-investigacion-cataluna-referendum_1453719/",
             date: "2017-10-02"
         },
@@ -70,20 +70,20 @@ define(function () {
             title: "Piqué, insultado y abucheado en el entrenamiento de la selección",
             desc: "Gritos de 'Piqué, cabrón, España es tu nación' en la Ciudad del Fútbol de Las Rozas. "
                 + "La Guardia Civil había retirado pancartas ofensivas contra el jugador pero no impidió el abucheo de los aficionados",
-            img: "http://estaticos.sport.es/resources/jpg/6/3/1506967611536.jpg",
+            img: "https://estaticos.sport.es/resources/jpg/6/3/1506967611536.jpg",
             url: "http://www.sport.es/es/noticias/seleccion/pique-insultado-abucheado-entrenamiento-seleccion-6327364",
             date: "2017-10-03"
         },
         {
             title: "La fiscalía dice que las cargas del 1-O \"no afectaron en absoluto la convivencia\"",
-            img: "http://statics.ccma.cat/multimedia/jpg/4/9/1506970117394.jpg",
+            img: "https://statics.ccma.cat/multimedia/jpg/4/9/1506970117394.jpg",
             url: "http://www.ccma.cat/324/la-fiscalia-diu-que-les-carregues-de-l1-o-no-van-afectar-en-absolut-la-convivencia/noticia/2812662/",
             date: "2017-10-03"
         },
         //4-oct
         {
             title: "Serbia acusa a la UE de \"doble rasero\" en las posturas hacia Cataluña y Kosovo",
-            img: "http://images.eldiario.es/politica/Macron-Rajoy-comprometido-unidad-Espana_EDIIMA20171002_0573_4.jpg",
+            img: "https://images.eldiario.es/politica/Macron-Rajoy-comprometido-unidad-Espana_EDIIMA20171002_0573_4.jpg",
             url: "http://www.eldiario.es/politica/Serbia-UE-posturas-Cataluna-Kosovo_0_692931337.html",
             date: "2017-10-04"
         },
